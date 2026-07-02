@@ -1,0 +1,21 @@
+# React
+DvdRental.Frontend/node_modules/
+DvdRental.Frontend/dist/
+
+# ASP.NET
+DvdRental.Api/**/bin/
+DvdRental.Api/**/obj/
+
+# Visual Studio
+.vs/
+
+# VS Code
+.vscode/
+
+# SQLite
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
